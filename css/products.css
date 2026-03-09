@@ -1,0 +1,239 @@
+/* ========================================
+   风行在线官方网站 - 产品中心样式
+   ======================================== */
+
+/* 页面头部 */
+.page-header {
+    position: relative;
+    padding-top: 180px;
+    padding-bottom: var(--spacing-3xl);
+    background: linear-gradient(135deg, #1A1A2E 0%, #16213E 100%);
+    color: var(--white);
+    overflow: hidden;
+}
+
+.page-header-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image:
+        radial-gradient(2px 2px at 20px 30px, rgba(255, 255, 255, 0.1), transparent),
+        radial-gradient(2px 2px at 60px 70px, rgba(255, 255, 255, 0.08), transparent),
+        radial-gradient(1px 1px at 50px 50px, rgba(255, 255, 255, 0.1), transparent);
+    background-size: 200px 200px;
+    animation: particles 20s linear infinite;
+}
+
+@keyframes particles {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(-200px); }
+}
+
+.page-header-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg, transparent 0%, rgba(26, 26, 46, 0.5) 100%);
+}
+
+.page-header-content {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+}
+
+.page-header-title {
+    font-size: var(--font-size-5xl);
+    font-weight: 700;
+    margin-bottom: var(--spacing-md);
+}
+
+.page-header-subtitle {
+    font-size: var(--font-size-xl);
+    opacity: 0.8;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* 产品区块 */
+.product-section {
+    padding: var(--spacing-3xl) 0;
+}
+
+.product-section:nth-child(even) {
+    background-color: var(--bg-light);
+}
+
+.product-detail {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-3xl);
+    align-items: center;
+}
+
+.product-detail-reverse {
+    direction: rtl;
+}
+
+.product-detail-reverse > * {
+    direction: ltr;
+}
+
+/* 产品图片 */
+.product-detail-image {
+    aspect-ratio: 16/10;
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+    box-shadow: var(--shadow-lg);
+}
+
+.product-image-placeholder {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, var(--primary-color) 0%, #FF8C00 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--white);
+    font-size: 80px;
+}
+
+.product-detail-reverse .product-image-placeholder {
+    background: linear-gradient(135deg, var(--secondary-color) 0%, var(--secondary-dark) 100%);
+}
+
+/* 产品内容 */
+.product-detail-content {
+    padding: var(--spacing-lg);
+}
+
+.product-badge {
+    display: inline-block;
+    padding: 6px 16px;
+    background: linear-gradient(135deg, var(--primary-color) 0%, #FF8C00 100%);
+    color: var(--white);
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    border-radius: var(--radius-full);
+    margin-bottom: var(--spacing-md);
+}
+
+.product-detail-title {
+    font-size: var(--font-size-4xl);
+    font-weight: 700;
+    margin-bottom: var(--spacing-md);
+    color: var(--text-dark);
+}
+
+.product-detail-intro {
+    font-size: var(--font-size-md);
+    line-height: 1.8;
+    color: var(--text-light);
+    margin-bottom: var(--spacing-lg);
+}
+
+/* 产品特性 */
+.product-features {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-xl);
+}
+
+.feature-item {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    font-size: var(--font-size-md);
+    color: var(--text-medium);
+}
+
+.feature-item i {
+    color: var(--primary-color);
+    font-size: var(--font-size-lg);
+}
+
+/* 产品操作按钮 */
+.product-actions {
+    display: flex;
+    gap: var(--spacing-md);
+    flex-wrap: wrap;
+}
+
+.btn-outline {
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+    background: transparent;
+}
+
+.btn-outline:hover {
+    background: var(--primary-color);
+    color: var(--white);
+}
+
+/* ========================================
+   响应式设计
+   ======================================== */
+
+@media (max-width: 1024px) {
+    .page-header-title {
+        font-size: var(--font-size-4xl);
+    }
+
+    .page-header-subtitle {
+        font-size: var(--font-size-lg);
+    }
+
+    .product-detail,
+    .product-detail-reverse {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-xl);
+    }
+
+    .product-detail-reverse {
+        direction: ltr;
+    }
+
+    .product-features {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .page-header {
+        padding-top: 140px;
+        padding-bottom: var(--spacing-xl);
+    }
+
+    .page-header-title {
+        font-size: var(--font-size-3xl);
+    }
+
+    .page-header-subtitle {
+        font-size: var(--font-size-md);
+    }
+
+    .product-section {
+        padding: var(--spacing-xl) 0;
+    }
+
+    .product-detail-title {
+        font-size: var(--font-size-2xl);
+    }
+
+    .product-image-placeholder {
+        font-size: 48px;
+    }
+
+    .product-actions {
+        flex-direction: column;
+    }
+
+    .product-actions .btn {
+        width: 100%;
+    }
+}

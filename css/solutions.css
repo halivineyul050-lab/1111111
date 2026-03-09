@@ -1,0 +1,425 @@
+/* ========================================
+   风行在线官方网站 - 解决方案样式
+   ======================================== */
+
+/* 页面头部 */
+.page-header {
+    position: relative;
+    padding-top: 180px;
+    padding-bottom: var(--spacing-3xl);
+    background: linear-gradient(135deg, #1A1A2E 0%, #16213E 100%);
+    color: var(--white);
+}
+
+.page-header-content {
+    text-align: center;
+}
+
+.page-header-title {
+    font-size: var(--font-size-5xl);
+    font-weight: 700;
+    margin-bottom: var(--spacing-md);
+}
+
+.page-header-subtitle {
+    font-size: var(--font-size-xl);
+    opacity: 0.8;
+}
+
+/* 解决方案导航 */
+.solution-nav {
+    position: sticky;
+    top: 80px;
+    z-index: 100;
+    background-color: var(--bg-white);
+    border-bottom: 1px solid var(--border-light);
+    padding: var(--spacing-md) 0;
+    box-shadow: var(--shadow-sm);
+}
+
+.solution-nav-inner {
+    display: flex;
+    justify-content: center;
+    gap: var(--spacing-lg);
+    flex-wrap: wrap;
+}
+
+.solution-nav-link {
+    padding: 8px 24px;
+    font-size: var(--font-size-md);
+    font-weight: 500;
+    color: var(--text-light);
+    border-radius: var(--radius-full);
+    transition: all var(--transition-base);
+}
+
+.solution-nav-link:hover,
+.solution-nav-link.active {
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+/* 解决方案区块 */
+.solution-section {
+    padding: var(--spacing-3xl) 0;
+}
+
+.solution-section:nth-child(even) {
+    background-color: var(--bg-light);
+}
+
+/* 解决方案头部 */
+.solution-hero {
+    text-align: center;
+    margin-bottom: var(--spacing-3xl);
+}
+
+.solution-hero-icon {
+    width: 100px;
+    height: 100px;
+    margin: 0 auto var(--spacing-lg);
+    background: linear-gradient(135deg, var(--primary-color) 0%, #FF8C00 100%);
+    border-radius: var(--radius-xl);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--white);
+    font-size: 48px;
+}
+
+.solution-badge {
+    display: inline-block;
+    padding: 8px 24px;
+    background: linear-gradient(135deg, var(--primary-color) 0%, #FF8C00 100%);
+    color: var(--white);
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    border-radius: var(--radius-full);
+    margin-bottom: var(--spacing-md);
+}
+
+.solution-title {
+    font-size: var(--font-size-4xl);
+    font-weight: 700;
+    margin-bottom: var(--spacing-md);
+    color: var(--text-dark);
+}
+
+.solution-intro {
+    font-size: var(--font-size-lg);
+    color: var(--text-light);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* 解决方案卡片网格 */
+.solution-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-xl);
+    margin-bottom: var(--spacing-3xl);
+}
+
+.solution-card {
+    background-color: var(--bg-white);
+    border-radius: var(--radius-xl);
+    padding: var(--spacing-xl);
+    box-shadow: var(--shadow-sm);
+    transition: all var(--transition-base);
+}
+
+.solution-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+}
+
+.solution-card-icon {
+    width: 60px;
+    height: 60px;
+    margin-bottom: var(--spacing-md);
+    background: linear-gradient(135deg, var(--secondary-color) 0%, var(--secondary-dark) 100%);
+    border-radius: var(--radius-lg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--white);
+    font-size: 24px;
+}
+
+.solution-card-title {
+    font-size: var(--font-size-lg);
+    font-weight: 600;
+    margin-bottom: var(--spacing-sm);
+    color: var(--text-dark);
+}
+
+.solution-card-desc {
+    font-size: var(--font-size-sm);
+    color: var(--text-light);
+    line-height: 1.6;
+}
+
+/* 解决方案CTA */
+.solution-cta {
+    background: linear-gradient(135deg, var(--primary-color) 0%, #FF8C00 100%);
+    border-radius: var(--radius-xl);
+    padding: var(--spacing-2xl);
+    color: var(--white);
+    text-align: center;
+}
+
+.solution-cta-title {
+    font-size: var(--font-size-2xl);
+    font-weight: 700;
+    margin-bottom: var(--spacing-xl);
+}
+
+.solution-cta-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-lg);
+    margin-bottom: var(--spacing-xl);
+}
+
+.solution-cta-item {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--spacing-md);
+    text-align: left;
+}
+
+.solution-cta-item i {
+    font-size: 24px;
+    flex-shrink: 0;
+}
+
+.solution-cta-item strong {
+    display: block;
+    font-size: var(--font-size-lg);
+    margin-bottom: 4px;
+}
+
+.solution-cta-item p {
+    font-size: var(--font-size-sm);
+    opacity: 0.9;
+}
+
+/* 合作优势 */
+.solution-benefits {
+    margin-top: var(--spacing-3xl);
+}
+
+.solution-benefits-title {
+    font-size: var(--font-size-2xl);
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: var(--spacing-xl);
+    color: var(--text-dark);
+}
+
+.solution-benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-lg);
+}
+
+.benefit-item {
+    text-align: center;
+    padding: var(--spacing-xl);
+    background-color: var(--bg-white);
+    border-radius: var(--radius-lg);
+}
+
+.benefit-number {
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: var(--spacing-sm);
+}
+
+.benefit-text {
+    font-size: var(--font-size-md);
+    color: var(--text-medium);
+}
+
+/* 合作流程 */
+.solution-process {
+    margin-top: var(--spacing-3xl);
+}
+
+.solution-process-title {
+    font-size: var(--font-size-2xl);
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: var(--spacing-xl);
+    color: var(--text-dark);
+}
+
+.solution-process-steps {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.process-step {
+    flex: 1;
+    text-align: center;
+}
+
+.process-number {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto var(--spacing-md);
+    background: linear-gradient(135deg, var(--primary-color) 0%, #FF8C00 100%);
+    border-radius: var(--radius-full);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--white);
+}
+
+.process-content strong {
+    display: block;
+    font-size: var(--font-size-lg);
+    margin-bottom: 4px;
+    color: var(--text-dark);
+}
+
+.process-content p {
+    font-size: var(--font-size-sm);
+    color: var(--text-light);
+}
+
+.process-arrow {
+    color: var(--primary-color);
+    font-size: 24px;
+    padding: 0 var(--spacing-md);
+}
+
+/* 联系我们 */
+.solution-contact {
+    background: linear-gradient(135deg, var(--secondary-color) 0%, var(--secondary-dark) 100%);
+    border-radius: var(--radius-xl);
+    padding: var(--spacing-2xl);
+    color: var(--white);
+    text-align: center;
+}
+
+.solution-contact-title {
+    font-size: var(--font-size-2xl);
+    font-weight: 700;
+    margin-bottom: var(--spacing-md);
+}
+
+.solution-contact-desc {
+    font-size: var(--font-size-md);
+    opacity: 0.9;
+    margin-bottom: var(--spacing-xl);
+}
+
+.solution-contact-actions {
+    display: flex;
+    gap: var(--spacing-md);
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.btn-outline {
+    border: 2px solid var(--white);
+    color: var(--white);
+    background: transparent;
+}
+
+.btn-outline:hover {
+    background: var(--white);
+    color: var(--secondary-color);
+}
+
+/* ========================================
+   响应式设计
+   ======================================== */
+
+@media (max-width: 1024px) {
+    .page-header-title {
+        font-size: var(--font-size-4xl);
+    }
+
+    .solution-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .solution-cta-list {
+        grid-template-columns: 1fr;
+    }
+
+    .solution-benefits-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .solution-process-steps {
+        flex-wrap: wrap;
+    }
+
+    .process-arrow {
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .page-header {
+        padding-top: 140px;
+        padding-bottom: var(--spacing-xl);
+    }
+
+    .page-header-title {
+        font-size: var(--font-size-3xl);
+    }
+
+    .solution-nav {
+        position: static;
+    }
+
+    .solution-nav-inner {
+        gap: var(--spacing-sm);
+    }
+
+    .solution-nav-link {
+        padding: 6px 16px;
+        font-size: var(--font-size-sm);
+    }
+
+    .solution-section {
+        padding: var(--spacing-xl) 0;
+    }
+
+    .solution-grid,
+    .solution-benefits-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .solution-hero-icon {
+        width: 70px;
+        height: 70px;
+        font-size: 32px;
+    }
+
+    .solution-title {
+        font-size: var(--font-size-2xl);
+    }
+
+    .solution-intro {
+        font-size: var(--font-size-md);
+    }
+
+    .solution-contact-actions {
+        flex-direction: column;
+    }
+
+    .solution-contact-actions .btn {
+        width: 100%;
+    }
+}

@@ -1,0 +1,265 @@
+/* ========================================
+   风行在线官方网站 - 技术能力样式
+   ======================================== */
+
+/* 页面头部 */
+.page-header {
+    position: relative;
+    padding-top: 180px;
+    padding-bottom: var(--spacing-3xl);
+    background: linear-gradient(135deg, #1A1A2E 0%, #16213E 100%);
+    color: var(--white);
+}
+
+.page-header-content {
+    text-align: center;
+}
+
+.page-header-title {
+    font-size: var(--font-size-5xl);
+    font-weight: 700;
+    margin-bottom: var(--spacing-md);
+}
+
+.page-header-subtitle {
+    font-size: var(--font-size-xl);
+    opacity: 0.8;
+}
+
+/* 技术概览 */
+.tech-overview {
+    background: linear-gradient(135deg, var(--primary-color) 0%, #FF8C00 100%);
+    padding: var(--spacing-3xl) 0;
+    color: var(--white);
+}
+
+.tech-overview-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-lg);
+    text-align: center;
+}
+
+.tech-stat-number {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: var(--spacing-xs);
+}
+
+.tech-stat-label {
+    font-size: var(--font-size-md);
+    opacity: 0.9;
+}
+
+/* 技术区块 */
+.tech-section {
+    padding: var(--spacing-3xl) 0;
+}
+
+.tech-section:nth-child(even) {
+    background-color: var(--bg-light);
+}
+
+.tech-detail {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-3xl);
+    align-items: center;
+}
+
+.tech-detail-reverse {
+    direction: rtl;
+}
+
+.tech-detail-reverse > * {
+    direction: ltr;
+}
+
+/* 技术图片 */
+.tech-image {
+    aspect-ratio: 16/10;
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+    box-shadow: var(--shadow-lg);
+}
+
+.tech-image-placeholder {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, var(--primary-color) 0%, #FF8C00 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--white);
+    font-size: 80px;
+}
+
+.tech-detail-reverse .tech-image-placeholder {
+    background: linear-gradient(135deg, var(--secondary-color) 0%, var(--secondary-dark) 100%);
+}
+
+/* 技术内容 */
+.tech-content {
+    padding: var(--spacing-lg);
+}
+
+.tech-badge {
+    display: inline-block;
+    padding: 6px 16px;
+    background: linear-gradient(135deg, var(--primary-color) 0%, #FF8C00 100%);
+    color: var(--white);
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    border-radius: var(--radius-full);
+    margin-bottom: var(--spacing-md);
+}
+
+.tech-title {
+    font-size: var(--font-size-4xl);
+    font-weight: 700;
+    margin-bottom: var(--spacing-md);
+    color: var(--text-dark);
+}
+
+.tech-intro {
+    font-size: var(--font-size-md);
+    line-height: 1.8;
+    color: var(--text-light);
+    margin-bottom: var(--spacing-lg);
+}
+
+/* 技术特性 */
+.tech-features {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+.tech-feature-item {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--spacing-md);
+    font-size: var(--font-size-md);
+    color: var(--text-medium);
+}
+
+.tech-feature-item i {
+    color: var(--primary-color);
+    font-size: var(--font-size-lg);
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+/* 技术架构 */
+.tech-architecture {
+    padding: var(--spacing-3xl) 0;
+    background-color: var(--bg-dark);
+    color: var(--white);
+}
+
+.tech-architecture .section-title {
+    color: var(--white);
+}
+
+.tech-architecture .section-subtitle {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.architecture-grid {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.architecture-layer {
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-lg);
+}
+
+.layer-title {
+    font-size: var(--font-size-lg);
+    font-weight: 600;
+    margin-bottom: var(--spacing-md);
+    color: var(--primary-color);
+}
+
+.layer-items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-sm);
+}
+
+.layer-items span {
+    padding: 8px 16px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: var(--radius-md);
+    font-size: var(--font-size-sm);
+}
+
+/* ========================================
+   响应式设计
+   ======================================== */
+
+@media (max-width: 1024px) {
+    .page-header-title {
+        font-size: var(--font-size-4xl);
+    }
+
+    .tech-overview-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .tech-detail,
+    .tech-detail-reverse {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-xl);
+    }
+
+    .tech-detail-reverse {
+        direction: ltr;
+    }
+}
+
+@media (max-width: 768px) {
+    .page-header {
+        padding-top: 140px;
+        padding-bottom: var(--spacing-xl);
+    }
+
+    .page-header-title {
+        font-size: var(--font-size-3xl);
+    }
+
+    .tech-overview {
+        padding: var(--spacing-xl) 0;
+    }
+
+    .tech-overview-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--spacing-md);
+    }
+
+    .tech-stat-number {
+        font-size: 32px;
+    }
+
+    .tech-stat-label {
+        font-size: var(--font-size-sm);
+    }
+
+    .tech-section {
+        padding: var(--spacing-xl) 0;
+    }
+
+    .tech-title {
+        font-size: var(--font-size-2xl);
+    }
+
+    .tech-image-placeholder {
+        font-size: 48px;
+    }
+}

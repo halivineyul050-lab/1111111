@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="风行在线新闻动态 - 了解风行在线的最新企业新闻、产品动态和行业资讯">
+    <meta name="keywords" content="风行在线新闻,企业新闻,产品动态,行业资讯">
+    <title>新闻动态 - 风行在线</title>
+
+    <!-- 样式表 -->
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/news.css">
+
+    <!-- 图标库 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 头部导航 -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-inner">
+                <!-- Logo -->
+                <a href="index.html" class="header-logo">
+                    <div class="header-logo-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M8 5v14l11-7z"/>
+                        </svg>
+                    </div>
+                    <div class="header-logo-text">
+                        <span class="main">风行在线</span>
+                        <span class="sub">FUNSHION</span>
+                    </div>
+                </a>
+
+                <!-- 导航菜单 -->
+                <nav class="header-nav">
+                    <a href="index.html" class="header-nav-link">首页</a>
+                    <a href="products.html" class="header-nav-link">产品中心</a>
+                    <a href="solutions.html" class="header-nav-link">解决方案</a>
+                    <a href="technology.html" class="header-nav-link">技术能力</a>
+                    <a href="news.html" class="header-nav-link active">新闻动态</a>
+                    <a href="about.html" class="header-nav-link">关于我们</a>
+                </nav>
+
+                <!-- 右侧操作 -->
+                <div class="header-actions">
+                    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="菜单">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 移动端导航 -->
+        <nav class="mobile-nav" id="mobileNav">
+            <a href="index.html" class="mobile-nav-link">首页</a>
+            <a href="products.html" class="mobile-nav-link">产品中心</a>
+            <a href="solutions.html" class="mobile-nav-link">解决方案</a>
+            <a href="technology.html" class="mobile-nav-link">技术能力</a>
+            <a href="news.html" class="mobile-nav-link active">新闻动态</a>
+            <a href="about.html" class="mobile-nav-link">关于我们</a>
+        </nav>
+    </header>
+
+    <!-- 主内容 -->
+    <main>
+        <!-- 页面头部 -->
+        <section class="page-header">
+            <div class="page-header-bg"></div>
+            <div class="container">
+                <div class="page-header-content">
+                    <h1 class="page-header-title">新闻动态</h1>
+                    <p class="page-header-subtitle">了解风行在线的最新资讯</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 新闻分类 -->
+        <section class="news-categories">
+            <div class="container">
+                <div class="news-categories-inner">
+                    <button class="news-category-btn active" data-category="all">全部</button>
+                    <button class="news-category-btn" data-category="company">企业新闻</button>
+                    <button class="news-category-btn" data-category="product">产品动态</button>
+                    <button class="news-category-btn" data-category="industry">行业资讯</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 新闻列表 -->
+        <section class="news-list-section">
+            <div class="container">
+                <div class="news-grid">
+                    <!-- 新闻1 -->
+                    <article class="news-item" data-category="company">
+                        <div class="news-item-image">
+                            <div class="news-item-placeholder">
+                                <i class="fas fa-newspaper"></i>
+                            </div>
+                        </div>
+                        <div class="news-item-content">
+                            <div class="news-item-meta">
+                                <span class="news-item-category">企业新闻</span>
+                                <span class="news-item-date">2026-01-15</span>
+                            </div>
+                            <h3 class="news-item-title">
+                                <a href="#">风行在线发布欢鸿电视桌面系统，开启智能大屏新体验</a>
+                            </h3>
+                            <p class="news-item-excerpt">
+                                武汉风行在线技术有限公司正式发布自主研发的欢鸿电视桌面系统，为大屏用户带来全新智能体验。
+                            </p>
+                            <a href="#" class="news-item-link">阅读更多 <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <!-- 新闻2 -->
+                    <article class="news-item" data-category="product">
+                        <div class="news-item-image">
+                            <div class="news-item-placeholder">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                        </div>
+                        <div class="news-item-content">
+                            <div class="news-item-meta">
+                                <span class="news-item-category">产品动态</span>
+                                <span class="news-item-date">2026-01-10</span>
+                            </div>
+                            <h3 class="news-item-title">
+                                <a href="#">橙星梦工厂AI功能全新升级，内容创作更高效</a>
+                            </h3>
+                            <p class="news-item-excerpt">
+                                橙星梦工厂推出AI智能创作功能，助力内容创作者更高效地生产优质内容，降低创作门槛。
+                            </p>
+                            <a href="#" class="news-item-link">阅读更多 <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <!-- 新闻3 -->
+                    <article class="news-item" data-category="company">
+                        <div class="news-item-image">
+                            <div class="news-item-placeholder">
+                                <i class="fas fa-handshake"></i>
+                            </div>
+                        </div>
+                        <div class="news-item-content">
+                            <div class="news-item-meta">
+                                <span class="news-item-category">企业新闻</span>
+                                <span class="news-item-date">2026-01-05</span>
+                            </div>
+                            <h3 class="news-item-title">
+                                <a href="#">风行在线与多家运营商达成战略合作，共推数字文娱发展</a>
+                            </h3>
+                            <p class="news-item-excerpt">
+                                风行在线与多家省级运营商签署战略合作协议，共同推进数字文娱产业发展，为用户提供更优质的服务。
+                            </p>
+                            <a href="#" class="news-item-link">阅读更多 <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <!-- 新闻4 -->
+                    <article class="news-item" data-category="industry">
+                        <div class="news-item-image">
+                            <div class="news-item-placeholder">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                        </div>
+                        <div class="news-item-content">
+                            <div class="news-item-meta">
+                                <span class="news-item-category">行业资讯</span>
+                                <span class="news-item-date">2025-12-28</span>
+                            </div>
+                            <h3 class="news-item-title">
+                                <a href="#">2025年中国数字文娱行业发展报告发布</a>
+                            </h3>
+                            <p class="news-item-excerpt">
+                                报告显示，数字文娱行业持续快速发展，用户规模和市场规模均创历史新高。
+                            </p>
+                            <a href="#" class="news-item-link">阅读更多 <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <!-- 新闻5 -->
+                    <article class="news-item" data-category="product">
+                        <div class="news-item-image">
+                            <div class="news-item-placeholder">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                        </div>
+                        <div class="news-item-content">
+                            <div class="news-item-meta">
+                                <span class="news-item-category">产品动态</span>
+                                <span class="news-item-date">2025-12-20</span>
+                            </div>
+                            <h3 class="news-item-title">
+                                <a href="#">风行网APP全新升级，界面更美观功能更强大</a>
+                            </h3>
+                            <p class="news-item-excerpt">
+                                风行网APP发布全新版本，界面设计全面升级，新增多项实用功能，用户体验显著提升。
+                            </p>
+                            <a href="#" class="news-item-link">阅读更多 <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <!-- 新闻6 -->
+                    <article class="news-item" data-category="company">
+                        <div class="news-item-image">
+                            <div class="news-item-placeholder">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                        </div>
+                        <div class="news-item-content">
+                            <div class="news-item-meta">
+                                <span class="news-item-category">企业新闻</span>
+                                <span class="news-item-date">2025-12-15</span>
+                            </div>
+                            <h3 class="news-item-title">
+                                <a href="#">风行在线荣获"2025年度最具影响力视频平台"奖项</a>
+                            </h3>
+                            <p class="news-item-excerpt">
+                                在2025年中国互联网大会上，风行在线凭借出色的产品和服务荣获行业奖项。
+                            </p>
+                            <a href="#" class="news-item-link">阅读更多 <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <!-- 新闻7 -->
+                    <article class="news-item" data-category="industry">
+                        <div class="news-item-image">
+                            <div class="news-item-placeholder">
+                                <i class="fas fa-tv"></i>
+                            </div>
+                        </div>
+                        <div class="news-item-content">
+                            <div class="news-item-meta">
+                                <span class="news-item-category">行业资讯</span>
+                                <span class="news-item-date">2025-12-10</span>
+                            </div>
+                            <h3 class="news-item-title">
+                                <a href="#">OTT市场持续增长，大屏视频成为主流趋势</a>
+                            </h3>
+                            <p class="news-item-excerpt">
+                                随着智能电视普及率的提升，OTT视频服务迎来快速发展期，大屏视频成为用户观看主流。
+                            </p>
+                            <a href="#" class="news-item-link">阅读更多 <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <!-- 新闻8 -->
+                    <article class="news-item" data-category="product">
+                        <div class="news-item-image">
+                            <div class="news-item-placeholder">
+                                <i class="fas fa-cogs"></i>
+                            </div>
+                        </div>
+                        <div class="news-item-content">
+                            <div class="news-item-meta">
+                                <span class="news-item-category">产品动态</span>
+                                <span class="news-item-date">2025-12-05</span>
+                            </div>
+                            <h3 class="news-item-title">
+                                <a href="#">FUNUI系统发布5.0版本，性能提升30%</a>
+                            </h3>
+                            <p class="news-item-excerpt">
+                                风行FUNUI系统发布5.0版本，系统性能大幅提升，新增多项智能功能，为用户带来更流畅体验。
+                            </p>
+                            <a href="#" class="news-item-link">阅读更多 <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- 分页 -->
+                <div class="news-pagination">
+                    <button class="pagination-btn active">1</button>
+                    <button class="pagination-btn">2</button>
+                    <button class="pagination-btn">3</button>
+                    <span class="pagination-ellipsis">...</span>
+                    <button class="pagination-btn">10</button>
+                    <button class="pagination-btn pagination-next">
+                        下一页 <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <a href="index.html" class="footer-logo">
+                            <div class="footer-logo-icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M8 5v14l11-7z"/>
+                                </svg>
+                            </div>
+                            <span class="footer-logo-text">风行在线</span>
+                        </a>
+                        <p class="footer-description">
+                            北京风行在线技术有限公司，数字文娱内容头部服务商。
+                        </p>
+                    </div>
+
+                    <div class="footer-nav">
+                        <h4 class="footer-nav-title">快速链接</h4>
+                        <ul class="footer-nav-list">
+                            <li><a href="index.html" class="footer-nav-link">首页</a></li>
+                            <li><a href="products.html" class="footer-nav-link">产品中心</a></li>
+                            <li><a href="about.html" class="footer-nav-link">关于我们</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-nav">
+                        <h4 class="footer-nav-title">联系我们</h4>
+                        <ul class="footer-nav-list">
+                            <li><a href="about.html#contact" class="footer-nav-link">联系方式</a></li>
+                            <li><a href="mailto:pr@fun.tv" class="footer-nav-link">pr@fun.tv</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="footer-copyright">
+                    &copy; 2026 北京风行在线技术有限公司 版权所有
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
